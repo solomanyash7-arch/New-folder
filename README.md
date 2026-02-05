@@ -1,55 +1,61 @@
-# Poster Marketplace
+# 🎨 Poster Marketplace
 
-A web-based marketplace application for buying and selling posters, built with Python and Flask.
+A sleek, lightweight e-commerce platform for poster enthusiasts. Built with **Python** and **Flask**, this application allows artists to list their work and buyers to browse unique collections.
 
-## 📌 Overview
+---
 
-Poster Marketplace is a lightweight e-commerce platform that allows users to browse a collection of posters and list their own for sale. The application handles user data and product listings using a local SQLite database, ensuring a simple yet functional backend.
+## 📌 Project Overview
 
-## 🚀 Features
+Poster Marketplace bridges the gap between digital art and physical decor. By leveraging a local **SQLite** backend and a responsive **Flask** frontend, the app provides a seamless experience for managing user accounts and product inventories.
 
-- **User Authentication**: Secure user registration and login functionality.
-- **Product Listing**: Browse available posters with details.
-- **Sell Your Art**: Users can upload and list their own posters for sale.
-- **Image Management**: Uploaded poster images are securely stored in the `uploads/` directory.
-- **Database Integration**: Utilizes SQLite (`sellers.db`) for persistent data storage of users and products.
+### ✨ Key Features
+* **User Authentication**: Secure sign-up/login flow to protect user data.
+* **Artist Portal**: Easily upload, describe, and price your posters.
+* **Dynamic Gallery**: Browse a curated list of available artwork.
+* **Persistent Storage**: Reliable data management using SQLite (`sellers.db`).
+* **Automated Image Handling**: Dedicated `uploads/` directory for high-quality image management.
+
+---
 
 ## 🛠️ Tech Stack
 
-- **Backend**: Python, Flask
-- **Frontend**: HTML, CSS (stored in `static/` and `templates/`)
-- **Database**: SQLite
-- **File Handling**: Local filesystem storage for images
+| Layer | Technology |
+| :--- | :--- |
+| **Backend** | Python 3.x, Flask |
+| **Database** | SQLite |
+| **Frontend** | HTML5, CSS3, Jinja2 |
+| **Storage** | Local Filesystem (for assets) |
+
+---
 
 ## 📂 Project Structure
 
 ```text
 poster_marketplace/
-├── order/           # Order processing logic
-├── seed_images/     # Default/Initial images for the application
-├── static/          # CSS, JavaScript, and static images
-├── templates/       # HTML templates for the UI
-├── uploads/         # Directory for user-uploaded poster images
-├── app.py           # Main application entry point (Flask app)
-├── sellers.db       # SQLite database file
-├── requirements.txt # Python dependencies
-├── .gitignore       # Git ignore file
-└── README.md        # Project documentation
-⚙️ Installation & Setup
-Follow these steps to get a copy of the project up and running on your local machine.
+├── app.py           # Flask entry point & routes
+├── sellers.db       # Database (generated on first run)
+├── requirements.txt # Project dependencies
+├── order/           # Order processing modules
+├── static/          # CSS, JS, and global assets
+├── templates/       # Jinja2 HTML templates
+├── uploads/         # User-uploaded poster images
+└── seed_images/     # Initial placeholder images
+🚀 Getting Started
+Follow these steps to deploy a local instance of the Poster Marketplace.
 
-Prerequisites
-Python 3.x installed on your system.
+1. Prerequisites
+Python 3.8+ installed.
 
-pip (Python package manager).
+Git installed.
 
-Steps
-Clone the Repository
+2. Clone the Repository
+Open your terminal and run:
 
 Bash
 git clone [https://github.com/yashsoloman7/poster_marketplace.git](https://github.com/yashsoloman7/poster_marketplace.git)
 cd poster_marketplace
-Create a Virtual Environment (Optional but Recommended)
+3. Set Up a Virtual Environment (Recommended)
+This keeps your global Python installation clean and avoids dependency conflicts.
 
 Bash
 # Windows
@@ -59,28 +65,30 @@ venv\Scripts\activate
 # macOS/Linux
 python3 -m venv venv
 source venv/bin/activate
-Install Dependencies
-
+4. Install Dependencies
 Bash
+pip install --upgrade pip
 pip install -r requirements.txt
-Run the Application
-
+5. Launch the Application
 Bash
 python app.py
-Access the App Open your web browser and go to: http://127.0.0.1:5000
+Note: On your first run, the application will automatically initialize sellers.db if it doesn't already exist.
+
+6. Access the Marketplace
+Open your web browser and navigate to: http://127.0.0.1:5000
 
 🤝 Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
+We love collaboration! To contribute:
 
-Fork the project
+Fork the project.
 
-Create your feature branch (git checkout -b feature/AmazingFeature)
+Create your Feature Branch (git checkout -b feature/AmazingFeature).
 
-Commit your changes (git commit -m 'Add some AmazingFeature')
+Commit your changes (git commit -m 'Add some AmazingFeature').
 
-Push to the branch (git push origin feature/AmazingFeature)
+Push to the branch (git push origin feature/AmazingFeature).
 
-Open a Pull Request
+Open a Pull Request.
 
 📄 License
-This project is open source.
+This project is open-source.
